@@ -21,7 +21,7 @@ def main():
     system.add_products(p2)
     system.add_products(p3)
 
-    # Agora sim, fazer pedidos
+    # Fazer pedidos
     system.place_order("Iphone 12", 1)
     system.place_order("Blusa NBA", 2)
 

@@ -84,9 +84,7 @@ Blusa NBA em estoque: 3
 ## Observações
 Este projeto não utiliza banco de dados; os dados existem apenas em memória enquanto o programa roda.
 
-Ideal para demonstração de POO, lógica de inventário e estrutura de código organizada.
-
-Pode ser usado como base para evoluir para uma versão com Flask e interface web.
+Vai ser usado como base para evoluir para uma versão com Flask e interface web.
 
 ## Tecnologias
 Python 3
